@@ -4,8 +4,13 @@
 
 Homework Hint Coach is a Streamlit application that helps students work through math and STEM homework using progressive, adaptive hints instead of complete solutions. It runs entirely offline on a local LLM via Ollama, so there's no API cost and no student data ever leaves the machine.
 
-![Homework Hint Coach demo](docs/demo.gif)
-*(screenshot / demo GIF goes here)*
+<table>
+<tr>
+<td width="33%"><img src="docs/homework-hint-coach.png" alt="Student enters a homework question"/><br/><sub><b>1. Ask your question</b></sub></td>
+<td width="33%"><img src="docs/homework-hint-coach2.png" alt="Coach gives a guided hint"/><br/><sub><b>2. Get a guided hint</b></sub></td>
+<td width="33%"><img src="docs/homework-hint-coach3.png" alt="Coach evaluates the student's attempt"/><br/><sub><b>3. Get feedback on your attempt</b></sub></td>
+</tr>
+</table>
 
 ---
 
